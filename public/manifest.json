@@ -1,0 +1,16 @@
+{
+    "name": "The Finish Line",
+    "short_name": "FinishLine",
+    "description": "A cinematic dashboard for legacy and focus.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#050505",
+    "theme_color": "#050505",
+    "icons": [
+      {
+        "src": "https://cdn-icons-png.flaticon.com/512/2583/2583217.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
